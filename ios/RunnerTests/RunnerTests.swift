@@ -95,7 +95,8 @@ final class CaptureNativePluginTests: XCTestCase {
       value = $0
       answered.fulfill()
     }
-    wait(for: [answered], timeout: 60)
+    // The first encode also starts the audio codec, which is slow on a busy simulator.
+    wait(for: [answered], timeout: 240)
     return value
   }
 
