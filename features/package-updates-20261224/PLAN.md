@@ -15,6 +15,7 @@ Deliverables: None
 
 Owners: `pubspec.yaml`, `pubspec.lock` and `.github/workflows/release.yml` hold the versions.
 Same cause: the hourly `Dependabot merge` workflow writes a plan for each update, but GitHub refuses its token (401), so both updates stayed without a plan → one planned update replaces them; the owner must renew the token (open).
+Single source: `pubspec.yaml`, `pubspec.lock` and `.github/workflows/release.yml`.
 
 ## Decisions + authorization
 
