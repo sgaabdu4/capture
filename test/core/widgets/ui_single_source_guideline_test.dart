@@ -331,9 +331,20 @@ void main() {
   });
 
   testWidgets('changed modal dialogs and shell meet accessibility guidelines', (tester) async {
+    final theme = buildAppTheme();
+    const edge = OutlineInputBorder(borderSide: .new(color: Palette.transparent));
     await _pumpAndCheckGuidelines(
       tester,
-      EntryDialogScreen(entry: sampleEntries.first, body: 'Seedling details'),
+      // The contrast check takes the most frequent dark colour, which must be the text and not the field edge.
+      Theme(
+        data: theme.copyWith(
+          inputDecorationTheme: theme.inputDecorationTheme.copyWith(
+            border: edge,
+            enabledBorder: edge,
+          ),
+        ),
+        child: EntryDialogScreen(entry: sampleEntries.first, body: 'Seedling details'),
+      ),
     );
     await _pumpAndCheckGuidelines(tester, const NotionGuideDialog(onClose: _noop));
     await _pumpAndCheckGuidelines(tester, const ResetDialog(onCancel: _noop, onReset: _noop));

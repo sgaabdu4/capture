@@ -183,7 +183,7 @@ Consistent spacing (`Spacing`), soft rounded paper cards (`Radii`), and responsi
 
 ## Components
 
-Shared UI controls live in `lib/core/widgets/` and are listed in `UI-LIBRARY.md`. Feature screens and widgets compose those shared controls instead of building raw Material base controls directly.
+Shared UI controls live in `lib/core/widgets/`. Feature screens and widgets compose those shared controls instead of building raw Material base controls directly.
 
 - Atoms (`lib/core/widgets/atoms/`): `InkButton`, `LineButton`, `LinkButton`, `IconAction`, `PaperField`, `PaperCheckbox`, `PaperSwitch`, `PaperDropdown`, `PaperSegmented`, `PaperCard`, `TapSurface`, `IconBadge`, `StatusDot`, `EmptyNote`, `Underlined`.
 - Shared layouts (`lib/core/widgets/`): `PageFrame`, `ExpandableCard`, `PaperDialog`.
