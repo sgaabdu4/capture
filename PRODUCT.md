@@ -41,4 +41,4 @@ Quiet, personal, notebook-like. Plain, truthful status wording ("Draft on this M
 - Flutter app: `lib/`, `macos/`, `ios/` (with the `CaptureControls` Control Centre extension), `pubspec.yaml`.
 - iPhone CI and TestFlight: `codemagic.yaml`. Mac releases: `.github/workflows/release.yml`.
 - Tests: `test/`.
-- Hard Eng checks: `hard-eng.gates.json`, `AGENTS.md`.
+- Checks: `hard-eng.json`, `AGENTS.md`.

@@ -1,0 +1,9 @@
+[
+  {"rule":"dart-lint flutter_skill_lints/android_zoom_transition","first":1,"counted":0},
+  {"rule":"design own-frame","first":2,"counted":0},
+  {"rule":"own-rules error-tracker","first":1,"counted":0},
+  {"rule":"own-rules settings-file","first":2,"counted":0},
+  {"rule":"own-rules ui-screen-styling","first":89,"counted":0},
+  {"rule":"risky-code flutter-impeller-off","first":1,"counted":0},
+  {"rule":"workflows shellcheck","first":2,"counted":0}
+]

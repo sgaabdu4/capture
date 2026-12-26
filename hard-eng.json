@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "base_branch": "main",
+  "flutter": "3.50.4",
+  "xcode_settings": ["RUNNER_ENTITLEMENTS=DebugCoverage"],
+  "screens": { "library": ["lib/core/widgets"] }
+}
