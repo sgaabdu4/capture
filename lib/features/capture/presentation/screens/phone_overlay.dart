@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:capture/core/extensions/extensions.dart';
 import 'package:capture/core/theme/spacing.dart';
+import 'package:capture/core/widgets/pills/recording_pill.dart';
+import 'package:capture/core/widgets/pills/working_pill.dart';
 import 'package:capture/features/capture/presentation/notifiers/capture_flow_notifier.dart';
 import 'package:capture/features/capture/presentation/notifiers/recording_meter_notifier.dart';
 import 'package:capture/features/capture/presentation/screens/phone_review.dart';
-import 'package:capture/features/capture/presentation/widgets/recording_pill.dart';
-import 'package:capture/features/capture/presentation/widgets/working_pill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
