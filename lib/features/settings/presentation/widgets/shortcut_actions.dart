@@ -3,8 +3,8 @@ import 'package:capture/core/testing/app_widget_keys.dart';
 import 'package:capture/core/theme/spacing.dart';
 import 'package:capture/core/widgets/atoms/ink_button.dart';
 import 'package:capture/core/widgets/atoms/line_button.dart';
+import 'package:capture/core/widgets/atoms/shortcut_keys.dart';
 import 'package:capture/features/settings/domain/entities/shortcut.dart';
-import 'package:capture/features/settings/presentation/widgets/shortcut_keys.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Recording shows a prompt and Cancel; recorded shows the keys, Save and Cancel; else the keys and Record.

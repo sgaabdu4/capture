@@ -1,6 +1,6 @@
 import 'package:capture/core/extensions/extensions.dart';
 import 'package:capture/core/theme/spacing.dart';
-import 'package:capture/features/capture/presentation/widgets/mic_button.dart';
+import 'package:capture/core/widgets/atoms/mic_button.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Mic button, what it will do, the Mac's shortcut hint and the latest flow line.

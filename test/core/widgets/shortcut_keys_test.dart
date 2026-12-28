@@ -1,6 +1,6 @@
 import 'package:capture/core/theme/app_theme.dart';
 import 'package:capture/core/theme/fonts.dart';
-import 'package:capture/features/settings/presentation/widgets/shortcut_keys.dart';
+import 'package:capture/core/widgets/atoms/shortcut_keys.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

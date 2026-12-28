@@ -1,6 +1,6 @@
 import 'package:capture/core/theme/overlay_tokens.dart';
 import 'package:capture/core/theme/palette.dart';
-import 'package:capture/features/capture/presentation/widgets/pill_surface.dart';
+import 'package:capture/core/widgets/pills/pill_surface.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Spinner and what Capture is doing, as `WorkingPill` in `Overlay.swift`.
