@@ -3,6 +3,7 @@ import 'package:capture/core/theme/palette.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The charcoal capsule behind every iPhone pill, as `PillBackground` in `Overlay.swift`.
+/// Not TapSurface: it is one tap target without a shadow, and a pill floats and holds its own buttons.
 class PillSurface extends StatelessWidget {
   const PillSurface({required this.padding, required this.child, super.key});
 
