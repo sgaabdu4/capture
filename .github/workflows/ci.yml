@@ -1,4 +1,4 @@
-# Written by `hard-eng install`, sha256:3d868c91a30ca9ef. Keep your own jobs in another file.
+# Written by `hard-eng install`, sha256:38a75d99603589a2. Keep your own jobs in another file.
 name: ci
 
 on:
@@ -261,9 +261,12 @@ jobs:
         run: |
           releases=https://storage.googleapis.com/flutter_infra_release/releases
           place="${RUNNER_TOOL_CACHE:-$RUNNER_TEMP}/hard-eng-flutter-3.50.4"
+          case "$(uname -m)" in arm64) arch=arm64 ;; *) arch=x64 ;; esac
+          # The image of a machine can hold it where the action subosito/flutter-action keeps it.
+          held="${RUNNER_TOOL_CACHE:-$RUNNER_TEMP}/flutter/stable-3.50.4-$arch"
+          if [ ! -x "$place/flutter/bin/flutter" ] && [ -x "$held/flutter/bin/flutter" ]; then place="$held"; fi
           new="$place.new-${RUNNER_NAME:-one}"
           if [ ! -x "$place/flutter/bin/flutter" ]; then
-            case "$(uname -m)" in arm64) arch=arm64 ;; *) arch=x64 ;; esac
             curl -fsSL --retry 3 -o "$RUNNER_TEMP/flutter-releases.json" "$releases/releases_macos.json"
             found=$(jq -r --arg arch "$arch" 'first(.releases[] | select(.version == "3.50.4" and .channel == "stable" and (.dart_sdk_arch // "x64") == $arch)) | .sha256 + " " + .archive' "$RUNNER_TEMP/flutter-releases.json")
             if [ -z "$found" ]; then echo "Flutter 3.50.4 is no stable $arch release in $releases/releases_macos.json" >&2; exit 1; fi
