@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "outcome": "The iPhone app is built with Flutter 3.50.4, like the Mac app, and the small drawn parts live in the shared library.",
+  "scope": "codemagic.yaml names Flutter 3.50.4. The record button, the recording pills and the shortcut keys move into lib/core/widgets with only their import lines changed, so their look stays. The test package stays, because Flutter pins what it needs.",
+  "undo": "Revert the commits of this branch in a new request, which releases the next version. A version that Apple has approved cannot be taken back.",
+  "criteria": [
+    { "id": "recording-pill", "text": "The recording pill still shows while recording and stops it.",
+      "proof": { "kind": "pin", "file": "test/app/capture_app_test.dart", "test": "the recording pill stops the recording" } },
+    { "id": "review-pill", "text": "The pill under the review card still keeps a capture for later.",
+      "proof": { "kind": "pin", "file": "test/app/capture_app_test.dart", "test": "the review card keeps a capture for later, edits it or dismisses it" } },
+    { "id": "record-button", "text": "The record button still starts a recording on the first launch.",
+      "proof": { "kind": "pin", "file": "test/app/capture_app_test.dart", "test": "first launch shows the setup steps and still records" } },
+    { "id": "shortcut-keys", "text": "The shortcut keys still show the modifier symbols.",
+      "proof": { "kind": "test", "file": "test/core/widgets/shortcut_keys_test.dart", "test": "the shortcut keys fall back to a font that holds the modifier symbols" } }
+  ]
+}
