@@ -185,7 +185,8 @@ Consistent spacing (`Spacing`), soft rounded paper cards (`Radii`), and responsi
 
 Shared UI controls live in `lib/core/widgets/`. Feature screens and widgets compose those shared controls instead of building raw Material base controls directly.
 
-- Atoms (`lib/core/widgets/atoms/`): `InkButton`, `LineButton`, `LinkButton`, `IconAction`, `PaperField`, `PaperCheckbox`, `PaperSwitch`, `PaperDropdown`, `PaperSegmented`, `PaperCard`, `TapSurface`, `IconBadge`, `StatusDot`, `EmptyNote`, `Underlined`.
+- Atoms (`lib/core/widgets/atoms/`): `InkButton`, `LineButton`, `LinkButton`, `IconAction`, `PaperField`, `PaperCheckbox`, `PaperSwitch`, `PaperDropdown`, `PaperSegmented`, `PaperCard`, `TapSurface`, `IconBadge`, `StatusDot`, `EmptyNote`, `Underlined`, `MicButton`, `ShortcutKeys`.
+- Pills (`lib/core/widgets/pills/`): `RecordingPill`, `WorkingPill`, `ReviewPill`, all on `PillSurface`, and `Waveform`.
 - Shared layouts (`lib/core/widgets/`): `PageFrame`, `ExpandableCard`, `PaperDialog`.
 - Feature surfaces (`lib/features/*/presentation/`): Home, Groups, Recordings, To-do, Upcoming, Settings, Onboarding, review editor, and iPhone overlay.
 
