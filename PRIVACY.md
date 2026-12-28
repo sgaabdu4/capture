@@ -1,19 +1,19 @@
 # Capture privacy policy
 
-Last updated: 23 September 2026
+Last updated: 28 December 2026
 
 Capture is made by Afenso Ltd. This policy covers Capture for iPhone and Capture for Mac.
 
 ## What stays on your device
 
-- **Audio.** Capture records only while the recording pill shows. Speech is transcribed on your device by the Parakeet model. Audio is never uploaded.
+- **Audio.** Capture records only while the recording pill shows. Speech is transcribed on your device by the Parakeet model. The audio leaves your device only when you save: it then goes to your own Notion.
 - **Recordings and transcripts.** These are kept on your device until you delete them.
 - **Keys.** Your TypeSafe key and Notion token are stored in the device Keychain.
 
 ## What leaves your device
 
 - **To TypeSafe (Jev), for sorting.** Capture sends the transcript text and your group descriptions, using your own TypeSafe key. TypeSafe's privacy policy covers that data.
-- **To Notion, for saving.** Capture sends the sorted items after you approve them, or automatically if you turn on auto-save. It uses your own Notion connection. Notion's privacy policy covers that data.
+- **To Notion, for saving.** Capture sends the sorted items and the recording after you approve them, or automatically if you turn on auto-save. It uses your own Notion connection. Notion's privacy policy covers that data.
 - **Model download.** Capture downloads the speech model from Hugging Face once. No personal data is sent.
 
 Afenso Ltd does not run a server for Capture and does not receive your audio, transcripts or keys.
